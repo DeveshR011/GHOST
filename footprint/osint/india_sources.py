@@ -1,0 +1,1 @@
+INDIA_SOURCES = ["Naukri", "Foundit", "Shine", "Apna", "Internshala", "Justdial", "Sulekha", "IndiaMART", "TradeIndia", "99acres", "MagicBricks", "NoBroker", "Housing.com", "CommonFloor", "GST/MCA/Zauba/Tofler"]

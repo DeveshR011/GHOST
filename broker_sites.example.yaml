@@ -1,0 +1,11 @@
+india_local_directories:
+  - broker_name: Justdial
+    country: India
+    removal_type: delete/suppress/unclear
+    captcha_expected: true
+    manual_steps: "Review listing and use official support/grievance flow."
+global_people_search:
+  - broker_name: Whitepages
+    country: US
+    removal_type: opt-out
+    manual_steps: "Manual opt-out; verify current process before sending data."

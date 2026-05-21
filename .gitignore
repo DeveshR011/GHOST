@@ -1,0 +1,43 @@
+.ghost/
+.env
+*.enc
+reports/
+exports/
+evidence/
+screenshots/
+imports/
+requests/private/
+request_drafts/
+*.private.md
+*.private.json
+*.sensitive.*
+__pycache__/
+.pytest_cache/
+.hypothesis/
+*.egg-info/
+
+# Build and dist
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Linting / typing caches
+.mypy_cache/
+.ruff_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Misc
+*.log
+*.bak
+*.tmp

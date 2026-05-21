@@ -1,0 +1,23 @@
+job_portals:
+  - Naukri
+  - Foundit
+  - Shine
+  - Apna
+  - Internshala
+local_directories:
+  - Justdial
+  - Sulekha
+  - IndiaMART
+  - TradeIndia
+property:
+  - 99acres
+  - MagicBricks
+  - NoBroker
+  - Housing.com
+  - CommonFloor
+public_records:
+  - GST
+  - MCA
+  - Zauba
+  - Tofler
+  - court/legal records

@@ -1,0 +1,93 @@
+AADHAAR_CHECKLIST = [
+    "Download masked Aadhaar from official UIDAI channels.",
+    "Stop using unmasked Aadhaar where masked Aadhaar is accepted.",
+    "Generate VID and use VID instead of Aadhaar number where possible.",
+    "Lock Aadhaar/UID where appropriate for your usage pattern.",
+    "Lock Aadhaar biometrics and unlock only when needed.",
+    "Check Aadhaar authentication history through official UIDAI channels.",
+    "Save suspicious authentication records in the local evidence vault.",
+    "Report suspicious Aadhaar use to UIDAI and track the complaint number.",
+    "List every private entity that received an Aadhaar copy.",
+    "Request deletion or replacement of unmasked Aadhaar copies from private companies.",
+    "Replace stored unmasked Aadhaar copies with masked Aadhaar where accepted.",
+]
+
+AADHAAR_WARNINGS = [
+    "Do not share Aadhaar publicly.",
+    "Do not upload Aadhaar to random websites.",
+    "Do not send full Aadhaar in email unless absolutely necessary.",
+    "Prefer masked Aadhaar, VID, offline verification, or other accepted ID where lawful.",
+]
+
+RESIDENCE_SCAN_SOURCES = [
+    "Old resumes",
+    "Job portals",
+    "Housing/rental portals",
+    "Local directories",
+    "Business listings",
+    "Social profiles",
+    "PDFs and images",
+    "Courier labels/invoice images",
+    "Old classified ads",
+    "Forum posts",
+    "Portfolio websites",
+    "WHOIS/domain records",
+    "School/college/alumni pages",
+]
+
+BANK_FRAUD_CHECKLIST = [
+    "Freeze or block affected cards, UPI handles, or netbanking access if misuse is suspected.",
+    "Contact the bank's official fraud/grievance channel and record complaint ID.",
+    "Change UPI PINs and banking passwords from trusted devices.",
+    "Review recent bank, wallet, BNPL, loan, and trading app activity.",
+    "Preserve screenshots, URLs, transaction IDs, SMS, emails, and call logs as evidence.",
+    "File a cybercrime complaint if fraud or unauthorized access occurred.",
+    "Track RBI Ombudsman escalation eligibility manually if bank grievance timelines lapse.",
+]
+
+INDIA_BROKERS = [
+    "Naukri",
+    "Indeed India",
+    "LinkedIn",
+    "Apna",
+    "Internshala",
+    "Shine",
+    "Monster/Foundit",
+    "Justdial",
+    "Sulekha",
+    "IndiaMART",
+    "TradeIndia",
+    "99acres",
+    "MagicBricks",
+    "NoBroker",
+    "Housing.com",
+    "CommonFloor",
+    "WhatsApp profile",
+    "Telegram username",
+    "UPI apps",
+    "Wallets",
+    "BNPL apps",
+    "Loan apps",
+    "Trading/demat apps",
+    "Mutual fund platforms",
+    "Telecom/self-care apps",
+    "E-commerce accounts",
+    "Courier/logistics accounts",
+    "Education/alumni portals",
+    "Domain WHOIS records",
+    "GitHub/public code",
+    "Public Google Drive/Docs links",
+]
+
+GLOBAL_BROKERS = [
+    "Google result removal",
+    "Bing result removal",
+    "Outdated cache removal",
+    "Global data broker opt-outs",
+    "Social profile deletion",
+    "Old account deletion",
+    "Domain WHOIS privacy",
+    "GitHub/code PII cleanup",
+    "Breach monitoring",
+    "Image/reverse-image checklist",
+]
