@@ -186,28 +186,6 @@ graph TB
     style REDACT fill:#dc2626,color:#fff
 ```
 
-### Module Map
-
-| Module | Responsibility | Lines |
-|--------|---------------|-------|
-| `cli.py` | Command handlers + argument parser | ~2000 |
-| `workspace.py` | SQLite workspace, schema, CRUD | ~540 |
-| `vault.py` | Encrypted vault (Fernet + PBKDF2) | ~130 |
-| `classify.py` | 24-category source classification | ~150 |
-| `risk.py` | Multi-factor risk scoring engine | ~400 |
-| `redact.py` | 14-pattern PII redaction | ~200 |
-| `graph.py` | Identity graph + bridge identifiers | ~250 |
-| `reports.py` | Markdown, HTML, PDF report generation | ~200 |
-| `tasks.py` | Automated task generation | ~130 |
-| `tui.py` | Full Textual terminal interface | ~290 |
-| `security.py` | File permissions + security audit | ~95 |
-| `score.py` | Attack surface scoring | ~80 |
-| `templates.py` | DPDP/erasure request templates | ~250 |
-| `enums.py` | Type-safe status/risk/PII enums | ~90 |
-| `exceptions.py` | Custom exception hierarchy | ~35 |
-
----
-
 ## How It Works
 
 ```mermaid
